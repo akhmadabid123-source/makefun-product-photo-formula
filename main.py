@@ -14,14 +14,14 @@ ENTRY = (
     "e-commerce photo of [PRODUCT: material+color+finish], centered on "
     "[BACKGROUND: color+surface], [ANGLE: degrees+height], [LENS: mm], "
     "[LIGHTING: key direction+modifier+fill], [STYLE: mood+one prop]; "
-    "fills 80% of frame, true-to-life color, sharp label, soft contact "
-    "shadow, square crop, no hands, no added text. EXAMPLE: Studio "
-    "e-commerce photo of a 750ml matte-black steel bottle, centered on "
-    "warm-white seamless paper, 45-degree three-quarter at product "
-    "height, 85mm, large softbox upper-left + white bounce card right, "
-    "minimal spa style on pale stone; fills 80% of frame, true-to-life "
-    "color, sharp logo, soft contact shadow, square crop, no hands, no "
-    "added text."
+    "fills 80% of frame, true-to-life color, sharp front label, no "
+    "glare, soft contact shadow, square crop, no hands, no added text. "
+    "EXAMPLE: Studio e-commerce photo of a 750ml matte-black steel "
+    "bottle, centered on warm-white seamless paper, 45-degree "
+    "three-quarter at product height, 85mm, large softbox upper-left + "
+    "white bounce card right, minimal spa style on pale stone; fills "
+    "80% of frame, true-to-life color, sharp front logo, no glare, "
+    "soft contact shadow, square crop, no hands, no added text."
 )
 
 

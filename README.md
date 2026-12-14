@@ -11,8 +11,8 @@ and paste. Includes one filled example on a 750ml matte-black steel bottle.
 
 ## Run
 
-`main.py` writes the formula to `/output/entry.txt` (UTF-8, 722 characters,
-101 words — inside the 1–780 character / under-120-word gate) and prints it.
+`main.py` writes the formula to `/output/entry.txt` (UTF-8, 754 characters,
+107 words — inside the 1–780 character / under-120-word gate) and prints it.
 Python standard library only, no network, deterministic output on every run.
 
 MIT licensed. An original entry for the make.fun product photo prompt
